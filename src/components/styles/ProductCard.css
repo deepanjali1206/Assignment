@@ -1,0 +1,147 @@
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.product-brand {
+  font-weight: 600;
+  font-size: 17px;
+  color: #1e1e2f;
+  letter-spacing: -0.2px;
+}
+
+.product-badge {
+  background: #eef2ff;
+  color: #4f52e0;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 40px;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.product-price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e1e2f;
+  margin: 6px 0 2px;
+  letter-spacing: -0.5px;
+}
+
+.product-price small {
+  font-size: 15px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-left: 4px;
+}
+
+.product-discount {
+  font-weight: 600;
+  font-size: 13px;
+  padding: 2px 12px;
+  border-radius: 40px;
+  display: inline-block;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+
+.product-discount.positive {
+  background: #ecfdf3;
+  color: #067647;
+}
+
+.product-discount.negative {
+  background: #fef3f2;
+  color: #b42318;
+}
+
+.view-details-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.text-muted {
+  color: #6b7a93;
+  font-size: 13px;
+}
+
+.btn-details {
+  color: #6366f1;
+  font-weight: 500;
+  padding: 8px 6px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.btn-details:hover {
+  text-decoration: underline;
+}
+
+.product-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #f0f3f8;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.2s;
+  background: transparent;
+  color: #1e1e2f;
+  flex: 1 1 auto;
+  min-width: 80px;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: #1e1e2f;
+  color: #ffffff;
+  border-color: #1e1e2f;
+}
+
+.btn-primary:hover {
+  background: #2d2d44;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(30, 30, 47, 0.15);
+}
+
+.btn-compare {
+  border: 1px solid #d0d8e3;
+  color: #2d3748;
+  background: #f9faff;
+}
+
+.btn-compare:hover {
+  background: #eef2ff;
+  border-color: #6366f1;
+}
+
+.btn-compare.active {
+  background: #eef2ff;
+  border-color: #6366f1;
+  color: #4f52e0;
+}
